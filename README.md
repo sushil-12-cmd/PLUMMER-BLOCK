@@ -55,3 +55,5 @@ The Plummer Block supports a rotating shaft through a bearing fitted inside its 
 
 ## 9. RESULT
 Thus, the 3D model of a Plummer Block was successfully created using Autodesk Fusion 360.
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/1d532d4a-0471-486f-9984-847ec323d21f" />
+
